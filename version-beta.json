@@ -1,5 +1,5 @@
 {
-  "version": "0.13.2",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.13.2/Cobranzas-0.13.2.apk",
-  "notas": "Beta: la app ya te nombra como Lucca."
+  "version": "0.13.3",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.13.3/Cobranzas-0.13.3.apk",
+  "notas": "Beta: una factura marcada como pagada queda pagada (sin el aviso de \"Pagada sin cobro\" ni el filtro \"A revisar\")."
 }
