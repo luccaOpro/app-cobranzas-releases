@@ -1,5 +1,5 @@
 {
-  "version": "0.13.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.13.0/Cobranzas-0.13.0.apk",
-  "notas": "Beta: control del mes (Laura coteja lo que pidió cada empresa con el crudo y da el OK antes de facturar) y valores fijos de los clientes que ponen sus propios precios."
+  "version": "0.13.1",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.13.1/Cobranzas-0.13.1.apk",
+  "notas": "Beta: en el control del mes, marcar Coincide / No coincide es instantáneo y cada empresa va por su cuenta."
 }
