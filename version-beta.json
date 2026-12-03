@@ -1,5 +1,5 @@
 {
-  "version": "0.10.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.10.0/Cobranzas-0.10.0.apk",
-  "notas": "Beta: cómo pagan los clientes (días promedio, ritmo y tendencia), calendario de cobros en la previsión, ordenar facturas por monto, transiciones nuevas e ícono nuevo."
+  "version": "0.11.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.11.0/Cobranzas-0.11.0.apk",
+  "notas": "Beta: el logo de Plus en la app (ícono, ingreso, carga), tirar hacia abajo para actualizar, cobro esperado en cada factura y ajustes de diseño."
 }
