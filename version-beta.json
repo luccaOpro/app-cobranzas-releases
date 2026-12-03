@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.8.0/Cobranzas-0.8.0.apk",
-  "notas": "Beta: período en Inicio (todo, este mes, mes pasado, este año, un mes o desde un mes), con números animados. Incluye el Excel completo y los avisos de la 0.7.0."
+  "version": "0.9.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.9.0/Cobranzas-0.9.0.apk",
+  "notas": "Beta: período también en Facturas y en cada cliente, deslizar la cabecera para cambiar de mes, comparación con el período anterior, estado de cuenta en PDF por cliente y gráfico por mes del cliente."
 }
