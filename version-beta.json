@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.7.0/Cobranzas-0.7.0.apk",
-  "notas": "Beta: Excel completo desde Resumen y avisos en el teléfono cuando una factura cumple los días sin cobrar. Incluye todo lo de la 0.6.0."
+  "version": "0.8.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.8.0/Cobranzas-0.8.0.apk",
+  "notas": "Beta: período en Inicio (todo, este mes, mes pasado, este año, un mes o desde un mes), con números animados. Incluye el Excel completo y los avisos de la 0.7.0."
 }
