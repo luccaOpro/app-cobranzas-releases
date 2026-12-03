@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.4.0/Cobranzas-0.4.0.apk",
-  "notas": "Panel nuevo: gráficos, antigüedad de la deuda, alertas para revisar y ajustes."
+  "version": "0.5.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.5.0/Cobranzas-0.5.0.apk",
+  "notas": "Diseño nuevo: modo oscuro, barra con botón +, fichas de clientes, ocultar montos y bloqueo con huella."
 }
