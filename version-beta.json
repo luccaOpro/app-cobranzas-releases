@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.6.0/Cobranzas-0.6.0.apk",
-  "notas": "Beta: datos en vivo con tu cuenta, cargar cobros desde Compartir (con IA), Gonzi, Valores, previsión de cobros, buscador y resumen en PDF."
+  "version": "0.7.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.7.0/Cobranzas-0.7.0.apk",
+  "notas": "Beta: Excel completo desde Resumen y avisos en el teléfono cuando una factura cumple los días sin cobrar. Incluye todo lo de la 0.6.0."
 }
