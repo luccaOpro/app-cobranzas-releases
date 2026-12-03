@@ -1,5 +1,5 @@
 {
-  "version": "0.11.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.11.0/Cobranzas-0.11.0.apk",
-  "notas": "Beta: el logo de Plus en la app (ícono, ingreso, carga), tirar hacia abajo para actualizar, cobro esperado en cada factura y ajustes de diseño."
+  "version": "0.12.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.12.0/Cobranzas-0.12.0.apk",
+  "notas": "Beta: los comprobantes se leen en el teléfono (sin IA), Inicio sin el menú repetido y con el aro del logo animado, Tercerizados, y arreglo del desplazamiento de costado."
 }
