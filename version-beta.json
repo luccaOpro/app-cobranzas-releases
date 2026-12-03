@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.9.0/Cobranzas-0.9.0.apk",
-  "notas": "Beta: período también en Facturas y en cada cliente, deslizar la cabecera para cambiar de mes, comparación con el período anterior, estado de cuenta en PDF por cliente y gráfico por mes del cliente."
+  "version": "0.10.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.10.0/Cobranzas-0.10.0.apk",
+  "notas": "Beta: cómo pagan los clientes (días promedio, ritmo y tendencia), calendario de cobros en la previsión, ordenar facturas por monto, transiciones nuevas e ícono nuevo."
 }
