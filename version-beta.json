@@ -1,5 +1,5 @@
 {
-  "version": "0.12.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.12.0/Cobranzas-0.12.0.apk",
-  "notas": "Beta: los comprobantes se leen en el teléfono (sin IA), Inicio sin el menú repetido y con el aro del logo animado, Tercerizados, y arreglo del desplazamiento de costado."
+  "version": "0.13.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.13.0/Cobranzas-0.13.0.apk",
+  "notas": "Beta: control del mes (Laura coteja lo que pidió cada empresa con el crudo y da el OK antes de facturar) y valores fijos de los clientes que ponen sus propios precios."
 }
