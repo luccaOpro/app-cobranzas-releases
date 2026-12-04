@@ -1,5 +1,5 @@
 {
-  "version": "0.14.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.14.0/Cobranzas-0.14.0.apk",
-  "notas": "Beta: al imputar un cobro, \"Elegir a mano\" también muestra las facturas que marcaste como pagadas sin cobro, y si no cierra podés tomar la diferencia como retención."
+  "version": "0.14.1",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.14.1/Cobranzas-0.14.1.apk",
+  "notas": "Beta: botón para sacar foto del comprobante y aviso cuando el archivo no se puede leer o no parece un comprobante de pago."
 }
