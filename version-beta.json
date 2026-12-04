@@ -1,5 +1,5 @@
 {
-  "version": "0.14.1",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.14.1/Cobranzas-0.14.1.apk",
-  "notas": "Beta: botón para sacar foto del comprobante y aviso cuando el archivo no se puede leer o no parece un comprobante de pago."
+  "version": "0.16.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.16.0/Cobranzas-0.16.0.apk",
+  "notas": "Beta: Mis gastos (carga rápida, repetir los fijos, cuotas, comparación con lo cobrado) y Mis alquileres (cobros, aumentos y vencimientos con aviso). Cada cuenta ve solo lo suyo."
 }
