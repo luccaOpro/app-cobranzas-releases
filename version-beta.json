@@ -1,5 +1,5 @@
 {
-  "version": "0.20.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.20.0/Cobranzas-0.20.0.apk",
-  "notas": "Beta: calendario, meses y listas con el diseño de la app (con buscador en clientes), y el cobro desde comprobante se elige dentro de la hoja del +."
+  "version": "0.21.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.21.0/Cobranzas-0.21.0.apk",
+  "notas": "Beta: al mantener apretada una fila, se levanta y aparecen las acciones como íconos al lado (mantené apretado un ícono para ver su nombre)."
 }
