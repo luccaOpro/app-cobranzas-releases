@@ -1,5 +1,5 @@
 {
-  "version": "0.19.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.19.0/Cobranzas-0.19.0.apk",
-  "notas": "Beta: barra nueva con Gastos, menús ordenados (lo tuyo arriba), Para revisar plegable, mantener apretado para editar, roles y personalización en Ajustes, avisos con la marca de Plus y widgets nuevos en varios tamaños."
+  "version": "0.20.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.20.0/Cobranzas-0.20.0.apk",
+  "notas": "Beta: calendario, meses y listas con el diseño de la app (con buscador en clientes), y el cobro desde comprobante se elige dentro de la hoja del +."
 }
