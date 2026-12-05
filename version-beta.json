@@ -1,5 +1,5 @@
 {
-  "version": "0.21.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.21.0/Cobranzas-0.21.0.apk",
-  "notas": "Beta: al mantener apretada una fila, se levanta y aparecen las acciones como íconos al lado (mantené apretado un ícono para ver su nombre)."
+  "version": "0.21.1",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.21.1/Cobranzas-0.21.1.apk",
+  "notas": "Beta: los avisos muestran un solo logo y dicen más: cliente y fecha de la factura, categoría, cuota y estado del gasto, inquilino y día de pago del alquiler. Siguen sin montos."
 }
