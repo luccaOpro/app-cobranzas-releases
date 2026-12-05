@@ -1,5 +1,5 @@
 {
-  "version": "0.17.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.17.0/Cobranzas-0.17.0.apk",
-  "notas": "Beta: gastos que se repiten (mensual, bimestral, cuotas), el mes que viene se carga solo con el último valor y avisa cuando un gasto sube más de lo normal. Alquileres: corregir o borrar un valor."
+  "version": "0.18.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.18.0/Cobranzas-0.18.0.apk",
+  "notas": "Beta: widgets de pantalla de inicio (pagos del mes, alquileres por cobrar y cobranzas de Plus), sin montos, y acceso directo para cargar un gasto desde el ícono."
 }
