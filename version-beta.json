@@ -1,5 +1,5 @@
 {
-  "version": "0.18.2",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.18.2/Cobranzas-0.18.2.apk",
-  "notas": "Beta: widgets de pantalla de inicio (pagos del mes, alquileres por cobrar y cobranzas de Plus), sin montos, y acceso directo para cargar un gasto. El widget de Cobranzas abre Clientes en Sin pagar."
+  "version": "0.19.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.19.0/Cobranzas-0.19.0.apk",
+  "notas": "Beta: barra nueva con Gastos, menús ordenados (lo tuyo arriba), Para revisar plegable, mantener apretado para editar, roles y personalización en Ajustes, avisos con la marca de Plus y widgets nuevos en varios tamaños."
 }
