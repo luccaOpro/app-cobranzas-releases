@@ -1,5 +1,5 @@
 {
-  "version": "0.21.1",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.21.1/Cobranzas-0.21.1.apk",
-  "notas": "Beta: los avisos muestran un solo logo y dicen más: cliente y fecha de la factura, categoría, cuota y estado del gasto, inquilino y día de pago del alquiler. Siguen sin montos."
+  "version": "1.0.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.0.0/Cobranzas-1.0.0.apk",
+  "notas": "Versión 1.0 (beta): tutorial de bienvenida, \"Qué hay de nuevo\", exportar mis gastos y alquileres a Excel, registro de errores en Ajustes para el administrador y la app abre más rápido."
 }
