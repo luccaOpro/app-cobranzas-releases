@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v0.5.0/Cobranzas-0.5.0.apk",
-  "notas": "Diseño nuevo: modo oscuro, barra con botón +, fichas de clientes, ocultar montos y bloqueo con huella."
+  "version": "1.0.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.0.0/Cobranzas-1.0.0.apk",
+  "notas": "Versión 1.0: tutorial de bienvenida, gastos y alquileres personales, widgets, avisos rediseñados, menús al mantener apretado, exportar a Excel y la app abre más rápido."
 }
