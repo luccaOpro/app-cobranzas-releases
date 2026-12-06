@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.0.0/Cobranzas-1.0.0.apk",
-  "notas": "Versión 1.0 (beta): tutorial de bienvenida, \"Qué hay de nuevo\", exportar mis gastos y alquileres a Excel, registro de errores en Ajustes para el administrador y la app abre más rápido."
+  "version": "1.0.1",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.0.1/Cobranzas-1.0.1.apk",
+  "notas": "Versión 1.0.1 (beta): las usuarias pueden borrar cobros y errores de carga, dar de alta y editar clientes, y crear y borrar facturas."
 }
