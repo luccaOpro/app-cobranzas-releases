@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.1.1/Cobranzas-1.1.1.apk",
-  "notas": "Versión 1.1: IPC automático con ajuste sugerido en Valores (nunca cambia precios sin confirmar), aviso de IPC nuevo, calculadora de IPC, últimos aumentos, subir factura o comprobante desde una sola opción o desde Compartir, borrar factura solo para el administrador, CUIT con guiones automáticos y detalle de factura opcional."
+  "version": "1.1.2",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.1.2/Cobranzas-1.1.2.apk",
+  "notas": "Versión 1.1.2: al ajustar precios podés cambiar cada uno o dejarlo afuera, con resumen antes de aplicar, y la usuaria también puede aplicar el ajuste, decir \"Este mes no\" y cambiar precios. Incluye todo lo de la 1.1 (IPC automático, subir factura o comprobante, CUIT con guiones automáticos)."
 }
