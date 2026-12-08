@@ -1,5 +1,5 @@
 {
-  "version": "1.1.5",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.1.5/Cobranzas-1.1.5.apk",
-  "notas": "Versión 1.1.5: Historial tapa los montos con el ojo cerrado y se lee más claro; precios del ajuste con puntos de miles; interruptores y campos más visibles; \"Pagado\" en Gastos y centavos parejos en las listas."
+  "version": "1.1.6",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.1.6/Cobranzas-1.1.6.apk",
+  "notas": "Versión 1.1.6: letra más grande en detalles y ayudas; al cargar un cobro te dice qué falta; \"imputar\" ahora es \"aplicar a facturas\"; Inicio muestra los 3 avisos más importantes."
 }
