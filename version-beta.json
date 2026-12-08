@@ -1,5 +1,5 @@
 {
-  "version": "1.1.6",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.1.6/Cobranzas-1.1.6.apk",
-  "notas": "Versión 1.1.6: letra más grande en detalles y ayudas; al cargar un cobro te dice qué falta; \"imputar\" ahora es \"aplicar a facturas\"; Inicio muestra los 3 avisos más importantes."
+  "version": "1.2.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.2.0/Cobranzas-1.2.0.apk",
+  "notas": "Versión 1.2.0 (beta): barra de abajo nueva, pegada al borde, que se ve bien con gestos o con los tres botones; \"Cargar\" es el botón redondo de la derecha; modo oscuro renovado."
 }
