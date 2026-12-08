@@ -1,5 +1,5 @@
 {
-  "version": "1.1.4",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.1.4/Cobranzas-1.1.4.apk",
-  "notas": "Versión 1.1.4: ajustes de precios más seguros. Si un precio ya tiene un valor cargado en la fecha del ajuste, queda afuera en vez de frenar todo; \"precio fijo\" se aplica también a los precios ya programados; pegar un CUIT ya no corta números."
+  "version": "1.1.5",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.1.5/Cobranzas-1.1.5.apk",
+  "notas": "Versión 1.1.5: Historial tapa los montos con el ojo cerrado y se lee más claro; precios del ajuste con puntos de miles; interruptores y campos más visibles; \"Pagado\" en Gastos y centavos parejos en las listas."
 }
