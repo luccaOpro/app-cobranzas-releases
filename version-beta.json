@@ -1,5 +1,5 @@
 {
-  "version": "1.1.3",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.1.3/Cobranzas-1.1.3.apk",
-  "notas": "Versión 1.1.3: poner o sacar \"precio fijo\" sin cambiar el monto se aplica al precio de hoy. Incluye todo lo de la 1.1 (IPC automático, ajuste renglón por renglón, Valores para la usuaria, subir factura o comprobante, CUIT con guiones automáticos)."
+  "version": "1.1.4",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.1.4/Cobranzas-1.1.4.apk",
+  "notas": "Versión 1.1.4: ajustes de precios más seguros. Si un precio ya tiene un valor cargado en la fecha del ajuste, queda afuera en vez de frenar todo; \"precio fijo\" se aplica también a los precios ya programados; pegar un CUIT ya no corta números."
 }
