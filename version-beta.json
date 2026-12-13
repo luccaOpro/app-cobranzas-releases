@@ -1,5 +1,6 @@
 {
-  "version": "1.2.6",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.2.6/Cobranzas-1.2.6.apk",
-  "notas": "Versión 1.2.6 (beta): clientes desde ARCA, TusFacturas, mail, Drive y dólar."
+  "version": "1.3.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.3.0/Cobranzas-1.3.0.apk",
+  "sha256": "f3ee9362fbcefc6ed570a8a6d08def17b6b6fc43ebb0299155c0909f0c2a598b",
+  "notas": "Vuelven el estado de cuenta y recordar pago · Gastos y alquileres en Excel · Cargas más seguras · Más privada"
 }
