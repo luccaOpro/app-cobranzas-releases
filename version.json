@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.3.1/Cobranzas-1.3.1.apk",
-  "sha256": "d33c6ae7716c4e3dfe4abe964eda598212572dd76cdd4a4e0b1bcd5d2dac6573",
+  "version": "1.3.2",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.3.2/Cobranzas-1.3.2.apk",
+  "sha256": "f5c37275ba71cad1338c4cb48b73fc5375bb2e0071e651a20a2cd058eb2cf222",
   "notas": "Diseño nuevo: barra de abajo, menús y modo oscuro · Lee mejor los comprobantes del banco y, si duda del importe, elegís vos · Lo que está en dólares se ve también en pesos · Enviar la factura por mail y guardarla en Drive · Cargar un cobro desde la ficha del cliente · Mis gastos también en Más · Conexión con ARCA y TusFacturas, desde Ajustes · Lectura de avisos de pagos (prueba) · Si se corta internet, no se duplican las cargas · Más privada: los datos no se ven en las apps recientes"
 }
