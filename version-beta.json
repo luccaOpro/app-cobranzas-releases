@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.3.0/Cobranzas-1.3.0.apk",
-  "sha256": "f3ee9362fbcefc6ed570a8a6d08def17b6b6fc43ebb0299155c0909f0c2a598b",
-  "notas": "Vuelven el estado de cuenta y recordar pago · Gastos y alquileres en Excel · Cargas más seguras · Más privada"
+  "version": "1.3.1",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.3.1/Cobranzas-1.3.1.apk",
+  "sha256": "d33c6ae7716c4e3dfe4abe964eda598212572dd76cdd4a4e0b1bcd5d2dac6573",
+  "notas": "Lee mejor los comprobantes · Si duda, elegís vos"
 }
