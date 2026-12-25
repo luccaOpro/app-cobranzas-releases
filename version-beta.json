@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.3",
-    "apk_url":  "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.3.3/Cobranzas-1.3.3.apk",
-    "sha256":  "777c8d32925c5fe3d03f34cb30660837383d6b2759a3557f917b7b9c03e72c38",
-    "notas":  "Alquileres cobrados con el comprobante de la transferencia · Si no reconoce quién pagó, lo podés asociar a mano"
+  "version": "1.4.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.4.0/Cobranzas-1.4.0.apk",
+  "sha256": "07460f2852a159840aab94ce39e3832b1072a0505dd529675ec24124561f25cb",
+  "notas": "Suscripciones · Cobros en dólares · Avisa si un cobro parece repetido · Cambiar el comprobante limpia sus datos"
 }
