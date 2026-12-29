@@ -1,13 +1,14 @@
-# Cobranzas · Versiones
+# Cobranzas Plus · Distribución
 
-Canal de distribución de la app Android **Cobranzas**. El código fuente es privado; este
-repositorio solo publica los APK compilados y los archivos que la app consulta para
-actualizarse sola.
+Gestión de facturación, cobranzas, gastos y alquileres en Android. El acceso a los datos requiere iniciar sesión.
 
-| Archivo | Uso |
+[Consultar versiones y notas de publicación](https://github.com/luccaOpro/app-cobranzas-releases/releases)
+
+## Actualizaciones
+
+Para el uso habitual, mantené el canal estable. Las versiones beta permiten probar cambios antes de su publicación general.
+
+| Archivo | Contenido |
 | --- | --- |
-| [Releases](../../releases) | APK firmados de cada versión. Las marcadas como *pre-release* son betas. |
-| `version.json` | Última versión estable: número, enlace al APK y notas. |
-| `version-beta.json` | Lo mismo para quienes activaron el canal beta en la app. |
-
-La app no incluye datos de clientes: se conectan después de iniciar sesión.
+| [`version.json`](version.json) | Versión estable |
+| [`version-beta.json`](version-beta.json) | Versión de prueba |
