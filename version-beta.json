@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.4.0/Cobranzas-1.4.0.apk",
-  "sha256": "07460f2852a159840aab94ce39e3832b1072a0505dd529675ec24124561f25cb",
-  "notas": "Suscripciones · Cobros en dólares · Avisa si un cobro parece repetido · Cambiar el comprobante limpia sus datos"
+  "version": "1.5.0",
+  "apk_url": "https://github.com/luccaOpro/app-cobranzas-releases/releases/download/v1.5.0/Cobranzas-1.5.0.apk",
+  "sha256": "81fa825092de324497a035c432fb9acafed720dbd93dd3a05f40fb7e4d1fe0ce",
+  "notas": "Hablale a la app · Preguntá y te contesta"
 }
